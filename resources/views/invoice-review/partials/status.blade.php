@@ -1,0 +1,1 @@
+<span class="status {{ $status }}"><span aria-hidden="true">{{ ['needs_review' => '⌕', 'processing' => '↻', 'matched' => '✓', 'flagged' => '⚠', 'awaiting_supplier' => '↗', 'ready_to_pay' => '₹', 'paid' => '✓'][$status] }}</span>{{ \App\Models\Invoice::STATUSES[$status] }}</span>

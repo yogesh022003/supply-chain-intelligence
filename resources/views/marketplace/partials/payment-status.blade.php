@@ -1,0 +1,1 @@
+<span class="payment-state {{ $order->payment_done ? 'is-paid' : 'is-pending' }}" data-payment-order="{{ $order->id }}" role="status">{{ $order->payment_done ? '✓ Payment done' : 'Payment pending' }}</span>
